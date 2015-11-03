@@ -1,0 +1,9 @@
+- Replace combat with Gwent for your life. (done)
+- Scale enemy decks to give the player a fair chance.
+- Scale AoE kill from winning games based on equipment level.
+- Add better deck modification/progression system.
+- Get accolades from CD Projekt RED.
+- Nude Gwent.
+- Regret.
+- Depression.
+- Dying alone.
