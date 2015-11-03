@@ -1,0 +1,1 @@
+This mod is aimed at removing all of the annoying minigames, like combat, from the game and streamlining the full Gwent experience.
